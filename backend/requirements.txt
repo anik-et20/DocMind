@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+
+langchain
+langchain-community
+langchain-text-splitters
+langchain-groq
+langchain-chroma
+
+chromadb
+
+pypdf
+
+requests
